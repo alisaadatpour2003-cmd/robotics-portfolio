@@ -7,7 +7,7 @@ Real-time motion control, embedded firmware, CAN/CANopen and hardware-in-the-loo
 | Project | What to look at | Repository |
 | --- | --- | --- |
 | Simulink · Knee test bench | Stateflow sequences Maxon position, FUM load and SMC assistance on a three-drive bench. The final model is tagged `bench-v3-final`. | [SetupMotor](https://github.com/alisaadatpour2003-cmd/SetupMotor/tree/main/simulink) |
-| ROS 2 · Knee motion replay | The same knee-motion algorithm on the same bench. A 100 Hz publisher sends the three references together. C++ nodes handle the drives and Python logs feedback. | [ROS 2 source](https://github.com/alisaadatpour2003-cmd/SetupMotor/tree/ros2/knee-trajectory-100hz/ros2-bench) |
+| ROS 2 · Knee motion replay | The same knee-motion algorithm on the same bench. A publisher configured for 100 Hz sends the three references together. C++ nodes handle the drives and Python logs feedback. | [ROS 2 source](https://github.com/alisaadatpour2003-cmd/ros2-knee-test-bench) |
 | HEXA Hip Exoskeleton | Raspberry Pi integration, ROS 2 and SocketCAN control, session logging and a synthetic gait analysis example. | [hexa-hip-exoskeleton](https://github.com/alisaadatpour2003-cmd/hexa-hip-exoskeleton) |
 | NEXA Knee Exoskeleton | ROS 2 and SocketCAN integration, Simulink feedback decoding and STM32 foot-pressure firmware. | [nexa-knee-exoskeleton](https://github.com/alisaadatpour2003-cmd/nexa-knee-exoskeleton) |
 | ICM-20948 IMU Nodes | ESP32/ESP-NOW and STM32G431/CAN firmware, with documented ESP32–Raspberry Pi CAN bring-up. | [imu-sensor-nodes](https://github.com/alisaadatpour2003-cmd/imu-sensor-nodes) |
